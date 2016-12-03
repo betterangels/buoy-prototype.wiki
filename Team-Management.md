@@ -12,6 +12,13 @@ The threat model would be:
 * Should everyone be able to share any team?
 * Should all shared teams show on everyone's shared teams section?
 * Should there be an additional step to "claim" a shared team as one you care to broadcast to? (maybe this is YAGNI because people can set a "default team")
+* Probably only the team owner should be able to see the membership since this could be a large team (for instance, everyone).
+
+## Reducing obligatory setup steps
+
+Right now we have a lot of hoops that you have to jump through just to get started. We need to map out some common cases and count how many hoops the user has to jump through.
+
+Shared teams can reduce that by a lot because in theory if some administrator (or other user) has made a shared team that you want to broadcast to, then all you need to do is mark it as your default and you're done with team setup unless someone wants to add you to a team.
 
 # User types
 Buoy Owner, Team Owner, Team Member, Site User
