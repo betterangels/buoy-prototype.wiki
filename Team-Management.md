@@ -1,3 +1,18 @@
+# Open questions
+
+## Finding users vs. finding users
+How do we make it easier to find other users you want to add to your team without exposing sensitive information? We would like to balance "I can find the people I'm looking for" with "cops can figure out who else is on this buoy".
+
+The threat model would be:
+1. you are a buoy user with several teams
+2. the cops confiscate your phone and can now browse through everything that buoy exposes
+
+## Shared teams
+
+* Should everyone be able to share any team?
+* Should all shared teams show on everyone's shared teams section?
+* Should there be an additional step to "claim" a shared team as one you care to broadcast to? (maybe this is YAGNI because people can set a "default team")
+
 # User types
 Buoy Owner, Team Owner, Team Member, Site User
 
