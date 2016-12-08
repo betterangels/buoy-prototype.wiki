@@ -14,6 +14,7 @@ Create new Alerts:
 * Timed (not used in this walkthrough)
 * Contextual: leads to CONTEXTUAL ALERT CREATION (2)
 * Instant (most apparent, easiest to access, not used in this walkthrough)
+
 ** Pushing instant alert leads directly to ALERT SCREEN (3)
 
 ## 2.) CONTEXTUAL ALERT CREATION
