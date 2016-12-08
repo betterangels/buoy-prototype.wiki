@@ -43,11 +43,11 @@ CONTENT (Map and Text Chat most apparent):
 
 Carlos is from the Dominican Republic, is undocumented, and belongs to an organization, All for One, focused on supporting the immigrant population of his town. All for One created a Buoy two months ago, but Carlos has not created an Alert before.
 
-THE SITUATION:
+### THE SITUATION:
 
 As Carlos walks down the street he notices that two youths are being harassed by a four white men in a park. The situation is not yet violent, but the men are yelling and laughing and the youths look scared. Carlos knows that their parents are undocumented.
 
-CHOOSING TEAMS TO ALERT:
+### CHOOSING TEAMS TO ALERT:
 
 Carlos is approaching the group of men, but has a moment to send a Contextual Alert.
 Carlos pulls out his phone and opens the Buoy Mobile Home Page, and chooses to create a Contextual Alert. Carlos belongs to a few different teams within ‘All for One’. 
@@ -57,7 +57,7 @@ His default team is “Neighbor Support”, which is formed by the 8 other membe
 
 (Show Buoy Mobile Home Page, leading to Alert Creation Page)
 
-THE ALERT:
+### THE ALERT:
 
  “White dudes harassing kids, looks bad. Need some backup, cops might show”.
 
@@ -65,7 +65,7 @@ Carlos hits ‘send’ and the alert is sent out. Eleven people immediately get 
 
 With the Alert sent, Carlos can focus on the situation in front of him. He turns on the ‘Media/Record’ features of the Alert Screen and approaches the men.
 
-THE RESPONSE: 
+### THE RESPONSE: 
 
 All 11 potential responders, including AFO member Danielys, now have the same view of the situation. They see Carlos on the map, as well as his contextual description. Danielys is only a four minute walk away, and immediately responds that she can provide backup, and is about four minutes out. Three other members of AFO indicate they can come as well, but it looks like Danielys will arrive first. 
 
@@ -77,7 +77,7 @@ The three members of the Legal Team, who do not live in the immediate vicinity, 
 
 All of this is happening without Carlos taking any further Buoy-actions; he is currently occupied with confronting the harassers and videoing the event on his phone.
 
-THE RESULT:
+### THE RESULT:
 
 Carlos is nervous as he confronts the men, but is able to keep them occupied during the additional four minutes it takes for Danielys to arrive. The men now realize more people on are on the way and decide to leave, yelling insults at Carlos and Danielys.
 
@@ -85,6 +85,6 @@ Carlos comments in the Text Chat that the situation is de-escalating, and that t
 
 Carlos comments via Text Chat that the Alert doesn’t require more attention and thanks everyone for their quick response.
 
-Total duration: 11 minutes
+### Total duration: 11 minutes
 
-Situation result: Assholes leave
+### Situation result: Assholes leave
