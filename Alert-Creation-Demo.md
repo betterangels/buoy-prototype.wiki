@@ -1,4 +1,5 @@
 Basic contents and controls needed for Demo screens:
+
 1.) MOBILE HOME PAGE:
 Show:
 Active alerts: My alerts and alerts for teams that I belong to (count?). Control to access specific alert from: dropdown?
