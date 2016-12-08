@@ -5,7 +5,9 @@ Basic contents and controls needed for Demo screens:
 Show:
 
 Active alerts: My alerts and alerts for teams that I belong to (count?). 
+
 Control to access specific alert from: dropdown?
+
 Selecting an existing Alert leads to ALERT SCREEN (3)
 
 Create new Alerts:
