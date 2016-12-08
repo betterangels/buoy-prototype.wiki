@@ -17,16 +17,21 @@ Create new Alerts:
 ** Pushing instant alert leads directly to ALERT SCREEN (3)
 
 2.) CONTEXTUAL ALERT CREATION
+
 User decides on teams to include
+
 * Default teams are automatically included (need control to ‘remove’)
 * Other teams can be added (need control to ‘add’)
 
 Add “Alert Message” (Brief summary of the situation)
+
 Control to ‘Create’.
 * Creation leads to ALERT SCREEN (3)
 
 3.) ALERT SCREEN (same for ALERTERS and RESPONDERS)
+
 Need control to return to ‘MOBILE HOME PAGE’ (1)
+
 CONTENT (Map and Text Chat most apparent):
 * Map
 * Incident Text Chat
