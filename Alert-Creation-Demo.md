@@ -88,3 +88,18 @@ Carlos comments via Text Chat that the Alert doesn’t require more attention an
 ### Total duration: 11 minutes
 
 ### Situation result: Assholes leave
+
+# Potential creative direction for "Trailer":
+
+1.	Starts with Carlos's screen, showing actions as he creates alert.
+
+2.	Zoom out to show 11 versions of the Alert Screen (all Alerted Members, maybe split out by teams they belong to).
+ 
+3.	Zoom in to show screen on Danielys’s phone, she says she can respond.
+
+4.	Zoom out to show 3 other members of “Neighborhood Support” also indicate they can come (maybe with some text bubbles “On my way!”, “Ya voy, seis minutos”.
+
+5.	Shift to show the three screens of the “Legal Team” video chatting about who is available.
+
+6.	Focus back on Carlos, and his messages that things are calming down, video chat with Ana, and closing the Alert (via ‘all clear’ comment).
+
